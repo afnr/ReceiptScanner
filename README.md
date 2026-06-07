@@ -1,5 +1,7 @@
 An intelligent Streamlit web application that uses the Gemini 2.5 Flash multimodal model to scan receipt images and automatically populate an editable web form with the extracted data.
 
+For demo : https://youtu.be/1WqrU--vRMs
+
 AI Collaboration & Prompt Engineering (Interview Context) This repository was created as part of an interview assignment to demonstrate effective AI communication, prompt engineering, and rapid prototyping. The entire codebase and documentation were generated via AI under my strategic direction and iterative prompting.
 
 My Prompting Strategy:
